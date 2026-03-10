@@ -35,9 +35,13 @@ streamlit run streamlit.py
 • Repository Structure
 
 streamlit.py           # Web application
+
 pre-traitement.py      # Preprocessing & training
+
 confusion_matrix.png   # Model evaluation
+
 training_curves.png    # Training/validation curves
+
 README.md
 
 
