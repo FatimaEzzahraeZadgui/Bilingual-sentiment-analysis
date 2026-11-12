@@ -46,12 +46,3 @@ README.md
 
 
 △ Note: Trained model & tokenizer not included (large files)
-
-
-
-• Future Improvements
-
-*Add Neutral sentiment class
-*Use Transformer models (BERT, RoBERTa)
-*Support additional languages
-*Enhance preprocessing for informal text
